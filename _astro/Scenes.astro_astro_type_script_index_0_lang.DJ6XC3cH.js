@@ -1,0 +1,1 @@
+var e=[...document.querySelectorAll(`.scene`)];e.forEach((t,n)=>t.addEventListener(`focusin`,()=>{let r=e[n+1];if(getComputedStyle(t).position!==`sticky`||!r)return;let i=t.getBoundingClientRect().top;r.getBoundingClientRect().top<i+t.offsetHeight*.6&&scrollTo({top:t.parentElement.offsetTop+n*t.offsetHeight-i,behavior:`instant`})}));
