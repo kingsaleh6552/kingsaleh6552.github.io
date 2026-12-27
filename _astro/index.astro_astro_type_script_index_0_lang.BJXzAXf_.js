@@ -1,0 +1,1 @@
+var e=()=>{let e=location.hash.startsWith(`#work-`)&&document.querySelector(`${CSS.escape(location.hash.slice(1)).replace(/^/,`#`)} input`);e&&(e.checked=!0)};e(),addEventListener(`hashchange`,e);
