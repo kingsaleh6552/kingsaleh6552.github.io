@@ -1,3 +1,2 @@
 User-agent: *
-Disallow: /api/
-Sitemap: https://salai.ir/sitemap-index.xml
+Disallow: /pages/
